@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>AgroTech Paraná</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- ICONS -->
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- AOS -->
+
+  <link rel="stylesheet"
+  href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <nav>
+
+      <h2>🌱 AgroTech</h2>
+
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#tecnologias">Tecnologias</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+      </ul>
+
+      <button id="darkBtn">🌙</button>
+
+    </nav>
+
+    <div class="hero">
+
+      <h1>
+        Agro Forte, Futuro Sustentável
+      </h1>
+
+      <p>
+        Tecnologia, sustentabilidade e inovação transformando o agronegócio.
+      </p>
+
+      <button onclick="scrollToSection()">
+        Explorar Projeto
+      </button>
+
+    </div>
+
+  </header>
+
+  <!-- SOBRE -->
+
+  <section id="sobre" data-aos="fade-up">
+
+    <h2>Sobre o Projeto</h2>
+
+    <div class="sobre-container">
+
+      <img src="imagens/agro1.jpg">
+
+      <div>
+
+        <p>
+          A tecnologia no campo ajuda produtores a economizar água,
+          reduzir poluição e aumentar a produção agrícola.
+        </p>
+
+        <p>
+          Com drones, sensores e energia limpa,
+          é possível produzir mais sem prejudicar o meio ambiente.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CARDS -->
+
+  <section id="tecnologias">
+
+    <h2 data-aos="fade-up">
+      Tecnologias Sustentáveis
+    </h2>
+
+    <div class="cards">
+
+      <div class="card" data-aos="zoom-in">
+
+        <i class="fa-solid fa-solar-panel"></i>
+
+        <h3>Energia Solar</h3>
+
+        <p>
+          Energia limpa e renovável para fazendas.
+        </p>
+
+      </div>
+
+      <div class="card" data-aos="zoom-in">
+
+        <i class="fa-solid fa-droplet"></i>
+
+        <h3>Irrigação Inteligente</h3>
+
+        <p>
+          Economia de água usando sensores automáticos.
+        </p>
+
+      </div>
+
+      <div class="card" data-aos="zoom-in">
+
+        <i class="fa-solid fa-robot"></i>
+
+        <h3>Drones Agrícolas</h3>
+
+        <p>
+          Monitoramento moderno das plantações.
+        </p>
+
+      </div>
+
+      <div class="card" data-aos="zoom-in">
+
+        <i class="fa-solid fa-leaf"></i>
+
+        <h3>Sustentabilidade</h3>
+
+        <p>
+          Produção agrícola com menos impacto ambiental.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- VIDEO -->
+
+  <section class="video-section" data-aos="fade-up">
+
+    <h2>
+      Vídeo Sobre Agricultura Sustentável
+    </h2>
+
+    <iframe
+  width="800"
+  height="450"
+  src="https://www.youtube.com/embed/gFF8_SZHytE"
+  title="Embrapa - Futuro Sustentável"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+
+  </section>
+
+  <!-- GALERIA -->
+
+  <section id="galeria">
+
+    <h2 data-aos="fade-up">
+      Galeria
+    </h2>
+
+    <div class="galeria">
+
+      <img src="imagens/agro2.jpg">
+
+      <img src="imagens/solar.jpg">
+
+      <img src="imagens/drone.jpg">
+
+      <img src="imagens/tecnologia.jpg">
+
+    </div>
+
+  </section>
+
+  <!-- QUIZ -->
+
+  <section id="quiz" data-aos="fade-up">
+
+    <h2>Quiz Sustentável</h2>
+
+    <div class="quiz-box">
+
+      <img id="quizImagem" src="imagens/quiz1.jpg">
+
+      <h3 id="pergunta"></h3>
+
+      <div class="respostas">
+
+        <button class="quiz-btn"
+        onclick="verificarResposta(0)">
+        </button>
+
+        <button class="quiz-btn"
+        onclick="verificarResposta(1)">
+        </button>
+
+        <button class="quiz-btn"
+        onclick="verificarResposta(2)">
+        </button>
+
+        <button class="quiz-btn"
+        onclick="verificarResposta(3)">
+        </button>
+
+      </div>
+
+      <h2 id="pontuacao">
+        Pontos: 0
+      </h2>
+
+      <p id="resultado"></p>
+
+    </div>
+
+  </section>
+
+  <!-- CONTADOR -->
+
+  <section class="contador-section">
+
+    <h2>🌳 Simulador de Reflorestamento</h2>
+
+    <p>
+        Use suas moedas para comprar mudas e criar uma floresta.
+    </p>
+
+    <div class="painel-jogo">
+
+        <h3>💰 Moedas: <span id="moedas">50</span></h3>
+
+        <h3>🌿 Pontos Ambientais: <span id="pontos">0</span></h3>
+
+        <button onclick="comprarMuda()">
+            Comprar Muda (10 moedas)
+        </button>
+
+        <h3>
+            🌱 Mudas disponíveis:
+            <span id="mudas">0</span>
+        </h3>
+
+    </div>
+
+    <div id="terreno"></div>
+
+    <h2 id="mensagemFinal"></h2>
+
+</section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      Projeto Agrinho Programação 2026
+    </p>
+
+  </footer>
+
+  <!-- AOS -->
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    AOS.init();
+  </script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

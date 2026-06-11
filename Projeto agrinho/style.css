@@ -1,0 +1,455 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+  }
+  
+  body{
+    font-family:'Poppins',sans-serif;
+    background:#f4fff1;
+    color:#222;
+    transition:0.4s;
+  }
+  
+  /* HEADER */
+  
+  header{
+  
+    height:100vh;
+  
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url("imagens/fundo.jpg");
+  
+    background-size:cover;
+    background-position:center;
+  
+    color:white;
+  }
+  
+  /* NAVBAR */
+  
+  nav{
+  
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  
+    padding:20px 60px;
+  }
+  
+  nav ul{
+  
+    display:flex;
+    list-style:none;
+    gap:30px;
+  }
+  
+  nav a{
+  
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+  }
+  
+  nav a:hover{
+    color:#8cff95;
+  }
+  
+  /* HERO */
+  
+  .hero{
+  
+    height:80vh;
+  
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+  
+    text-align:center;
+    padding:20px;
+  }
+  
+  .hero h1{
+  
+    font-size:70px;
+    max-width:900px;
+  }
+  
+  .hero p{
+  
+    margin-top:20px;
+    font-size:22px;
+  }
+  
+  .hero button{
+    margin-top:30px;
+  }
+  
+  /* BUTTONS */
+  
+  button{
+  
+    background:#2e7d32;
+    color:white;
+  
+    border:none;
+  
+    padding:15px 30px;
+  
+    border-radius:10px;
+  
+    cursor:pointer;
+  
+    font-size:16px;
+  
+    transition:0.3s;
+  }
+  
+  button:hover{
+  
+    transform:scale(1.05);
+  
+    background:#1b5e20;
+  }
+  
+  /* SECTIONS */
+  
+  section{
+    padding:100px 10%;
+  }
+  
+  section h2{
+  
+    text-align:center;
+  
+    margin-bottom:50px;
+  
+    font-size:40px;
+  }
+  
+  /* SOBRE */
+  
+  .sobre-container{
+  
+    display:flex;
+  
+    gap:40px;
+  
+    align-items:center;
+  
+    flex-wrap:wrap;
+  }
+  
+  .sobre-container img{
+  
+    width:500px;
+  
+    border-radius:20px;
+  }
+  
+  .sobre-container p{
+  
+    font-size:20px;
+  
+    margin-bottom:20px;
+  }
+  
+  /* CARDS */
+  
+  .cards{
+  
+    display:grid;
+  
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+  
+    gap:30px;
+  }
+  
+  .card{
+  
+    background:white;
+  
+    padding:40px;
+  
+    border-radius:20px;
+  
+    text-align:center;
+  
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+  
+    transition:0.3s;
+  }
+  
+  .card:hover{
+  
+    transform:translateY(-10px);
+  }
+  
+  .card i{
+  
+    font-size:50px;
+  
+    color:#2e7d32;
+  
+    margin-bottom:20px;
+  }
+  
+  /* VIDEO */
+  
+  .video-section{
+    text-align:center;
+  }
+  
+  iframe{
+  
+    border-radius:20px;
+  
+    max-width:100%;
+  }
+  
+  /* GALERIA */
+  
+  .galeria{
+  
+    display:grid;
+  
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+  
+    gap:20px;
+  }
+  
+  .galeria img{
+  
+    width:100%;
+  
+    border-radius:20px;
+  
+    transition:0.3s;
+  }
+  
+  .galeria img:hover{
+  
+    transform:scale(1.03);
+  }
+  
+  /* QUIZ */
+  
+  .quiz-box{
+  
+    max-width:800px;
+  
+    margin:auto;
+  
+    background:white;
+  
+    padding:40px;
+  
+    border-radius:20px;
+  
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+  }
+  
+  .quiz-box img{
+  
+    width:100%;
+  
+    height:400px;
+  
+    object-fit:cover;
+  
+    border-radius:20px;
+  
+    margin-bottom:30px;
+  }
+  
+  #pergunta{
+  
+    font-size:30px;
+  
+    margin-bottom:30px;
+  }
+  
+  .respostas{
+  
+    display:grid;
+  
+    grid-template-columns:1fr 1fr;
+  
+    gap:20px;
+  }
+  
+  .quiz-btn{
+  
+    padding:20px;
+  
+    font-size:18px;
+  }
+  
+  #resultado{
+  
+    margin-top:30px;
+  
+    font-size:25px;
+  
+    font-weight:bold;
+  }
+  
+  #pontuacao{
+  
+    margin-top:30px;
+  
+    color:#2e7d32;
+  }
+  
+  /* CONTADOR */
+  
+  .contador-section{
+    text-align:center;
+  }
+  
+  #contador{
+  
+    font-size:80px;
+  
+    margin:20px 0;
+  
+    color:#2e7d32;
+  }
+  
+  /* FOOTER */
+  
+  footer{
+  
+    background:#1b5e20;
+  
+    color:white;
+  
+    text-align:center;
+  
+    padding:30px;
+  }
+  
+  /* DARK MODE */
+  
+  .dark{
+  
+    background:#121212;
+  
+    color:white;
+  }
+  
+  .dark .card{
+    background:#1e1e1e;
+  }
+  
+  .dark .quiz-box{
+    background:#1e1e1e;
+  }
+  
+  /* RESPONSIVO */
+  
+  @media(max-width:900px){
+  
+    .hero h1{
+      font-size:45px;
+    }
+  
+    nav{
+      flex-direction:column;
+      gap:20px;
+    }
+  
+    .respostas{
+      grid-template-columns:1fr;
+    }
+  
+    .sobre-container img{
+      width:100%;
+    }
+  
+  }
+  .painel-jogo{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+#terreno{
+    width:100%;
+    height:500px;
+
+    background:
+    linear-gradient(
+    #87CEEB 0%,
+    #87CEEB 55%,
+    #5fa83f 55%,
+    #5fa83f 100%);
+
+    border-radius:20px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    cursor:pointer;
+}
+
+.muda{
+    position:absolute;
+    font-size:25px;
+    user-select:none;
+}
+
+.arvore{
+    position:absolute;
+    font-size:55px;
+    user-select:none;
+
+    animation:crescer .5s;
+}
+
+@keyframes crescer{
+
+    from{
+        transform:scale(0);
+    }
+
+    to{
+        transform:scale(1);
+    }
+
+}
+.moeda-animada{
+
+  position:absolute;
+
+  font-size:30px;
+
+  pointer-events:none;
+
+  animation:subirMoeda 2s forwards;
+
+}
+
+@keyframes subirMoeda{
+
+  0%{
+
+      opacity:1;
+      transform:translateY(0);
+
+  }
+
+  100%{
+
+      opacity:0;
+      transform:translateY(-80px);
+
+  }
+
+} 
